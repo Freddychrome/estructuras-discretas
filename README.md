@@ -1,17 +1,8 @@
 # Estructuras Discretas
 
-Repositorio de ejercicios y programas de **Estructuras Discretas** desarrollados en **Prolog** y **C++** para la Escuela Profesional de Ingeniería de Sistemas (EPIS) — Universidad Nacional del Altiplano, Puno.
-
-- **Autor:** [@FreddyChrome](https://github.com/Freddychrome)
+Repositorio de ejercicios y programas de **Estructuras Discretas** desarrollados en **Prolog** y **C++** para la Escuela Profesional de Ingeniería de Sistemas 
+- **Autor:** @FreddyChrome
 - **Lenguajes:** SWI-Prolog y C++17
-
-## Resumen e Índice
-
-| # | Módulo | Lenguaje | Archivo |
-| :-: | :--- | :---: | :--- |
-| 1 | [Relaciones Familiares y Paradojas Genealógicas](#1-relaciones-familiares-y-paradojas-en-prolog) | Prolog | [`Relaciones.pl`](RELACIONES%20FAMILIARES%20EN%20PROLOG/Relaciones.pl) |
-| 2 | [Número Cromático de un Grafo (Prolog)](#2-numero-cromatico-en-prolog) | Prolog | [`numero_cromatico_grafo.pl`](NUMERO%20CROMATICO%20EN%20PROLOG/numero_cromatico_grafo.pl) |
-| 3 | [Número Cromático de un Grafo (C++)](#3-numero-cromatico-en-c) | C++ | [`numeroCromatico.cpp`](NUMERO%20CROMATICO%20EN%20C%2B%2B/numeroCromatico.cpp) |
 
 ## 1. Relaciones Familiares y Paradojas en Prolog
 
